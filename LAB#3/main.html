@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Інтернет-магазин</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4e9d8;
+}
+
+header {
+    background: linear-gradient(to right, #f47c57, #f26b4f);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.banner {
+    background-color: #a8c9b8;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 48px;
+    color: #2f5d50;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.product-card {
+    background-color: #e6d3b3;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product-card h2 {
+    margin: 10px 0 5px;
+    color: #2f5d50;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.price {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+button {
+    background-color: #f47c57;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d95f3f;
+}
+
+footer {
+    background: linear-gradient(to right, #f47c57, #f26b4f);
+    height: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LOGO</div>
+
+    <nav>
+        <a href="#">Головна</a>
+        <a href="#">Продукти</a>
+        <a href="#">Контакти</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h1>Електротовари</h1>
+</section>
+
+<main>
+<section class="products">
+
+    <article class="product-card">
+        <img src="https://th.bing.com/th/id/R.194ccb07a1bdec2dd335421721bc1b2d?rik=AaR6Fp5FSH%2bfgg&amp;pid=ImgRaw&amp;r=0" alt="iPhone X">
+        <h2>iPhone X</h2>
+        <p>Опис</p>
+        <div class="price">$100</div>
+        <button type="button">До корзини</button>
+    </article>
+
+    <article class="product-card">
+        <img src="https://img.jabko.ua/image/cache/catalog/products/2022/04/081823/iphone11-black-select-2019-max-5120.jpg.webp" alt="iPhone 11">
+        <h2>iPhone 11</h2>
+        <p>Опис</p>
+        <div class="price">$150</div>
+        <button type="button">До корзини</button>
+    </article>
+
+    <article class="product-card">
+        <img src="https://th.bing.com/th/id/R.10a14e6394eca91f2d7aeb507e2a347c?rik=9KxLYr1NQjVxeg&amp;pid=ImgRaw&amp;r=0" alt="iPhone 12">
+        <h2>iPhone 12</h2>
+        <p>Опис</p>
+        <div class="price">$200</div>
+        <button type="button">До корзини</button>
+    </article>
+
+    <article class="product-card">
+        <img src="https://estore.ua/media/wysiwyg/blog/iphone13/iphone-13-blue-select-2021.jpeg" alt="iPhone 13">
+        <h2>iPhone 13</h2>
+        <p>Опис</p>
+        <div class="price">$250</div>
+        <button type="button">До корзини</button>
+    </article>
+
+</section>
+</main>
+
+<footer></footer>
+
+</body>
+</html>
